@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>MemoryPairs.Core</AssemblyName>
+    <RootNamespace>MemoryPairs</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoWarn>CS8618;CS8600;CS8602;CS8603;CS8604;CS8625;CS0436;CS0108;CS0114;CS0169;CS0649;CS0414</NoWarn>
+  </PropertyGroup>
+</Project>
