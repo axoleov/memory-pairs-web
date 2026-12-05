@@ -1,0 +1,25 @@
+@namespace MemoryPairs.Web
+<!DOCTYPE html>
+<html lang="en" data-theme="System">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ws: wss:; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'self'; base-uri 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#eef3e6" />
+    <title>Memory Pairs</title>
+    <base href="/" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="app.css" />
+    <HeadOutlet @rendermode="new InteractiveServerRenderMode(prerender: false)" />
+</head>
+<body>
+    <Routes @rendermode="new InteractiveServerRenderMode(prerender: false)" />
+    <div id="blazor-error-ui" class="error" style="display:none">
+        Something went wrong. <a href="" class="reload">Reload</a>
+    </div>
+    <script src="js/audio.js"></script>
+    <script src="js/store.js"></script>
+    <script src="_framework/blazor.web.js"></script>
+</body>
+</html>

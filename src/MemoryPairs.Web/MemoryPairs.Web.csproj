@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>MemoryPairs.Web</RootNamespace>
+    <AssemblyName>MemoryPairs.Web</AssemblyName>
+    <UserSecretsId>memory-pairs-web</UserSecretsId>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MemoryPairs.Core/MemoryPairs.Core.csproj" />
+    <ProjectReference Include="../MemoryPairs.Components/MemoryPairs.Components.csproj" />
+  </ItemGroup>
+</Project>
