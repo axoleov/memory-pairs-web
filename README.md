@@ -17,6 +17,15 @@ Everything else is untouched: `MemoryPairs.Core` (engine, `DataRules`, `StageGen
 `ScoreService`, `MeadowJson`), `MeadowState`, `Words` + `Words.resx`, and all Razor components —
 `Home`, `Game`, `Map`, `History`, `Settings`, `Profile`, `Guide`, `Parents`, `MainLayout`, `Routes`.
 
+## Live on Render
+
+**https://memory-pairs-web.onrender.com** — free Docker web service
+(`srv-dc9t20flk1mc738cjpv0`, region Singapore), auto-deployed from
+`github.com/axoleov/memory-pairs-web` on every push to `main`.
+
+Free instances sleep after ~15 minutes idle; the first request then takes ~30 s to wake.
+Nothing is lost, because all progress lives in the visitor's browser.
+
 ## What works
 
 - Full game: stage peeks, flips, combos, hints/shuffles/peeks, points, star ratings, stage unlocking
