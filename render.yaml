@@ -1,0 +1,14 @@
+# Deploy with Render → New → Blueprint, pointed at this repository.
+services:
+  - type: web
+    name: memory-pairs
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: singapore        # closest to India; change to frankfurt/ohio if you prefer
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production

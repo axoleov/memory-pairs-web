@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/artifacts/
+**/.vs/
+**/*.user
+.git
+.gitignore
+README.md
+render.yaml
+screenshots/
+*.png
