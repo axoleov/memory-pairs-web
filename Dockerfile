@@ -9,7 +9,10 @@ COPY src/MemoryPairs.Web/MemoryPairs.Web.csproj src/MemoryPairs.Web/
 RUN dotnet restore src/MemoryPairs.Web/MemoryPairs.Web.csproj
 
 COPY . .
-RUN dotnet publish src/MemoryPairs.Web/MemoryPairs.Web.csproj -c Release -o /app --no-restore
+# Full source is present by now, so let publish re-run restore: restoring the bare
+# .csproj files only (the cached layer above) does not produce the framework static
+# web assets, and publishing from that state silently drops wwwroot/_framework.
+RUN dotnet publish src/MemoryPairs.Web/MemoryPairs.Web.csproj -c Release -o /app
 
 FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
